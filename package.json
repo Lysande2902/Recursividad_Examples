@@ -1,0 +1,16 @@
+{
+  "name": "recursion-examples",
+  "version": "1.0.0",
+  "description": "A collection of recursion examples in JavaScript.",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "recursion",
+    "examples",
+    "javascript"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
